@@ -1,0 +1,11 @@
+# Python files
+__pycache__/
+*.pyc
+
+# Local environment variables
+.env
+
+# Run data, model checkpoints, and local results
+data/
+models/
+results/
